@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fond du TextView -->
+    <solid android:color="#FFFFFF"/>
+
+    <!-- Bordure bleue -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/colorPrimary"/>
+
+    <!-- Coins arrondis -->
+    <corners android:radius="16dp"/>
+
+    <!-- Optionnel : padding interne -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+</shape>

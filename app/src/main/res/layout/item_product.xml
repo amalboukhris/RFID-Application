@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="1dp"
+    app:strokeColor="#E3E3E3"
+    app:strokeWidth="1dp"
+    android:backgroundTint="@android:color/white">
+
+    <!-- Réduction du padding principal de 16dp à 12dp -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- Image du produit - taille réduite de 80dp à 60dp -->
+        <FrameLayout
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginEnd="12dp">
+
+            <ImageView
+                android:id="@+id/ivProductImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Image du produit"
+                android:background="@drawable/image_border"
+                android:padding="3dp"
+                android:clipToOutline="true"/>
+
+            <!-- Badge de prix - taille de texte réduite -->
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:text="0.00 DT"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@drawable/bg_price_badge"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="3dp"
+                android:elevation="2dp"/>
+        </FrameLayout>
+
+        <!-- Détails du produit -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1">
+
+            <!-- Nom du produit - taille réduite -->
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C3E50"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:lineSpacingExtra="1dp"/>
+
+            <!-- Référence - taille réduite -->
+            <TextView
+                android:id="@+id/tvReference"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#7F8C8D"
+                android:textSize="11sp"
+                android:layout_marginTop="1dp"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <!-- EPC - taille réduite -->
+            <TextView
+                android:id="@+id/tvEpc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#95A5A6"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:maxLines="1"
+                android:ellipsize="middle"
+                android:fontFamily="monospace"/>
+
+            <!-- TVA - marge réduite et taille réduite -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+
+                <TextView
+                    android:id="@+id/tvTax"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#E74C3C"
+                    android:textSize="11sp"
+                    android:background="@drawable/bg_tax_chip"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="1dp"
+                    android:textStyle="bold"/>
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
